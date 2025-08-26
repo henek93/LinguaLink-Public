@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LinguaLink</string>
+    <string name="hello_text">AI와의 대화로 언어를 배우세요</string>
+    <string name="privacy_policy">이용약관 및 개인정보처리방침</string>
+    <string name="start_messaging">채팅 시작하기</string>
+    <string name="label">LinguaLink</string>
+    <string name="logo_description">로고</string>
+    <string name="password_visibility_toggle">비밀번호 표시/숨기기</string>
+    <string name="google_logo_description">구글 로고</string>
+
+    <!-- BooksScreen -->
+    <string name="library_title">라이브러리</string>
+    <string name="no_books_message">이 카테고리에 책이 없습니다</string>
+    <string name="add_book_content_description">책 추가</string>
+    <string name="menu_content_description">메뉴</string>
+    <string name="delete_button">삭제</string>
+    <string name="delete_selected_content_description">선택 항목 삭제</string>
+    <string name="clear_selection_button">선택 취소</string>
+
+    <!-- BookGridItem -->
+    <string name="no_cover_content_description">표지 없음</string>
+    <string name="selected_content_description">선택됨</string>
+    <string name="progress_percent">%d%%</string>
+
+    <!-- DeleteBooksDialog -->
+    <string name="delete_books_dialog_title">책 삭제</string>
+    <string name="delete_books_dialog_message">선택한 책을 삭제하시겠습니까? 이 작업은 되돌릴 수 없습니다.</string>
+    <string name="delete_books_dialog_confirm">삭제</string>
+    <string name="delete_books_dialog_cancel">취소</string>
+
+    <!-- ChatsScreen -->
+    <string name="no_chats_message">사용 가능한 채팅이 없습니다</string>
+    <string name="error_loading_chats">채팅을 불러오는데 실패했습니다</string>
+    <string name="add_chat_content_description">새 채팅 추가</string>
+
+    <!-- ChatsTopAppBar -->
+    <string name="search_chats_hint">채팅 검색</string>
+
+    <!-- ChatListItem -->
+    <string name="chat_icon_content_description">채팅 아이콘</string>
+    <string name="delete_chat_content_description">채팅 삭제</string>
+    <string name="no_messages_yet">아직 메시지가 없습니다</string>
+
+    <!-- CreateChatDialog -->
+    <string name="create_chat_dialog_title">채팅 제목 입력</string>
+    <string name="create_chat_dialog_label">채팅 제목</string>
+    <string name="create_chat_dialog_confirm">생성</string>
+    <string name="create_chat_dialog_cancel">취소</string>
+
+    <!-- DeleteChatDialog -->
+    <string name="delete_chat_dialog_title">채팅 삭제</string>
+    <string name="delete_chat_dialog_message">\'%1$s\'을(를) 삭제하시겠습니까?</string>
+    <string name="delete_chat_dialog_confirm">예</string>
+    <string name="delete_chat_dialog_cancel">아니오</string>
+
+    <!-- Dictionary -->
+    <string name="dictionary_title">사전</string>
+    <string name="search_placeholder">검색</string>
+    <string name="all_words">모든 단어</string>
+    <string name="translations_count">%d개의 단어</string>
+    <string name="no_words">단어가 없습니다</string>
+    <string name="learn_words">단어 학습</string>
+    <string name="close_selection_mode">선택 모드 닫기</string>
+    <string name="selected_words_count">%d개의 단어</string>
+    <string name="add_to_collection">컬렉션에 추가</string>
+    <string name="delete">삭제</string>
+    <string name="manage_collections">컬렉션 관리</string>
+    <string name="word_actions">단어 작업</string>
+    <string name="move_to_collection">컬렉션으로 이동</string>
+    <string name="delete_from_dictionary">사전에서 삭제</string>
+    <string name="delete_words_title">%d개의 단어 삭제</string>
+    <string name="delete_from_collection">\"%s\"에서 삭제</string>
+    <string name="close">닫기</string>
+    <string name="add_to_collections">컬렉션에 추가</string>
+    <string name="new_collection_placeholder">새 컬렉션</string>
+    <string name="add_collection">추가</string>
+    <string name="manage_collections_title">컬렉션 관리</string>
+    <string name="new_collection">새 컬렉션</string>
+    <string name="selected">선택됨</string>
+    <string name="show_menu">메뉴 표시</string>
+
+    <!-- FlashcardScreen -->
+    <string name="flashcard_title">단어 카드</string>
+    <string name="back_content_description">뒤로</string>
+    <string name="detecting_language">감지 중...</string>
+    <string name="swap_languages_content_description">언어 전환</string>
+    <string name="enter_word_placeholder">단어 입력</string>
+    <string name="speak_original_content_description">원문 읽기</string>
+    <string name="speak_translation_content_description">번역 읽기</string>
+    <string name="copy_original_content_description">원문 복사</string>
+    <string name="copy_translation_content_description">번역 복사</string>
+    <string name="add_to_dictionary_content_description">사전에 추가</string>
+    <string name="remove_from_dictionary_content_description">사전에서 삭제</string>
+    <string name="error_invalid_api_key">오류: 잘못된 API 키</string>
+    <string name="error_rate_limit_exceeded">오류: 요청 한도를 초과했습니다</string>
+    <string name="error_translation_failed">번역 오류: %s</string>
+    <string name="verb_forms_section_title">동사 변화</string>
+    <string name="examples_section_title">예문</string>
+    <string name="synonyms_section_title">동의어</string>
+    <string name="phrases_section_title">구문</string>
+    <string name="past_tab">과거</string>
+    <string name="present_tab">현재</string>
+    <string name="future_tab">미래</string>
+    <string name="event_label">이벤트</string>
+    <string name="now_label">현재</string>
+
+    <!-- LearnScreen -->
+    <string name="learn_screen_title">카드 (%1$d/%2$d)</string>
+    <string name="no_words_to_learn">학습할 단어가 없습니다</string>
+    <string name="input_translation_placeholder">번역 입력</string>
+    <string name="check_button">확인</string>
+    <string name="correct_answer">정답입니다!</string>
+    <string name="incorrect_answer">틀렸습니다. 다시 시도해주세요</string>
+    <string name="forgot_label">잊음</string>
+    <string name="remember_label">기억함</string>
+    <string name="play_sound_content_description">소리 재생</string>
+
+    <!-- MainScreen -->
+    <string name="menu_open_content_description">메뉴 열기</string>
+    <string name="search_in_chat_placeholder">채팅 내 검색</string>
+    <string name="avatar_content_description">아바타</string>
+    <string name="switch_to_light_theme">라이트 테마로 전환</string>
+    <string name="switch_to_dark_theme">다크 테마로 전환</string>
+    <string name="bookmark_content_description">북마크</string>
+    <string name="settings_content_description">설정</string>
+    <string name="sign_out_content_description">로그아웃</string>
+    <string name="language_label">언어</string>
+    <string name="delete_account_label">계정 삭제</string>
+    <string name="delete_account_confirm_title">계정을 삭제하시겠습니까?</string>
+    <string name="delete_account_confirm_message">정말로 계정을 삭제하시겠습니까? 이 작업은 되돌릴 수 없습니다.</string>
+    <string name="sign_out_label">로그아웃</string>
+    <string name="books_label">책</string>
+    <string name="chats_label">채팅</string>
+    <string name="dictionary_label">사전</string>
+
+    <!-- ReadingScreen -->
+    <string name="remaining_pages">남은 페이지: %d</string>
+    <string name="book_progress">책 진행률: %d%%</string>
+    <string name="decrease_font">글꼴 크기 줄이기</string>
+    <string name="increase_font">글꼴 크기 늘리기</string>
+    <string name="book_image_description">책 이미지</string>
+    <string name="chapter_list_title">목차</string>
+    <string name="no_chapters_found">목차를 찾을 수 없습니다</string>
+    <string name="text_copied">텍스트가 복사되었습니다</string>
+    <string name="translate_text">번역: %s</string>
+    <string name="default_chapter">1장</string>
+
+    <!-- LoginScreen -->
+    <string name="login_title">로그인</string>
+    <string name="login_subtitle">환영합니다</string>
+    <string name="email_tab">이메일</string>
+    <string name="phone_tab">전화번호</string>
+    <string name="email_label">이메일</string>
+    <string name="phone_label">전화번호</string>
+    <string name="password_label">비밀번호</string>
+    <string name="email_placeholder">hello@example.com</string>
+    <string name="phone_placeholder">+82 | 전화번호</string>
+    <string name="forgot_password">비밀번호를 잊으셨나요?</string>
+    <string name="sign_in_button">로그인</string>
+    <string name="or_sign_in_with">또는 다음으로 로그인</string>
+    <string name="google_sign_in_button">Google로 계속하기</string>
+    <string name="create_account_button">계정 만들기</string>
+    <string name="invalid_email_error">유효하지 않은 이메일</string>
+    <string name="invalid_password_error">비밀번호는 6자 이상이어야 합니다</string>
+    <string name="invalid_phone_error">유효하지 않은 전화번호</string>
+
+    <!-- SignUpScreen -->
+    <string name="sign_up_title">계정 만들기</string>
+    <string name="name_label">이름</string>
+    <string name="name_placeholder">홍길동</string>
+    <string name="password_requirements">비밀번호는 6자 이상이며 문자와 숫자를 포함해야 합니다</string>
+    <string name="terms_agreement">계속하기를 선택하면 당사의</string>
+    <string name="terms_of_service">이용약관에 동의하게 됩니다.</string>
+    <string name="sign_up_button">가입</string>
+    <string name="or_separator">또는</string>
+    <string name="google_sign_up_button">Google로 계속하기</string>
+    <string name="login_prompt">이미 계정이 있으신가요? 여기서 로그인하세요</string>
+    <string name="invalid_name_error">이름은 2자 이상이어야 합니다</string>
+
+    <!-- Consent Dialog -->
+    <string name="consent_title">데이터 처리 동의</string>
+    <string name="consent_message">LinguaLink을 계속 사용하려면 당사의 약관을 읽고 동의했음을 확인해 주세요  </string>
+    <string name="consent_agree">동의</string>
+    <string name="consent_decline">거부</string>
+    <string name="phone_sign_in_not_supported">전화번호 로그인은 아직 지원되지 않습니다</string>
+
+    <string name="book_count">%d</string>
+
+    <!-- Chat Screen -->
+    <string name="no_internet_connection">인터넷 연결 없음</string>
+    <string name="request_limit_reached">요청 한도 도달</string>
+    <string name="request_limit_message">하루 20회 요청 한도에 도달했습니다. 광고를 시청하면 추가로 20회 요청이 가능합니다.</string>
+    <string name="watch_ad">광고 보기</string>
+    <string name="cancel">취소</string>
+    <string name="message_hint">메시지</string>
+    <string name="info_image">정보</string>
+    <string name="stop_typing">입력 중지</string>
+    <string name="send_message">보내기</string>
+    <string name="retry">다시 시도</string>
+    <string name="copied">복사됨</string>
+    <string name="back">뒤로</string>
+    <string name="and">그리고</string>
+
+    <!-- Context Menu -->
+    <string name="copy_action">복사</string>
+    <string name="translate_action">번역</string>
+    <string name="select_all_action">전체 선택</string>
+
+    <!-- Reset Password -->
+    <string name="reset_password_success">비밀번호 재설정 이메일이 전송되었습니다</string>
+    <string name="reset_password_error">비밀번호 재설정 이메일 전송 실패</string>
+
+    <!-- Error Messages -->
+    <string name="network_error">네트워크 오류</string>
+    <string name="server_not_responding">서버가 응답하지 않습니다</string>
+    <string name="response_failed">메시지를 보내지 못했습니다</string>
+    <string name="interrupted_message">중단됨...</string>
+    <string name="search_hint">검색</string>
+
+    <!-- Translation Dialog -->
+    <string name="auto_language">자동</string>
+    <string name="enter_text_placeholder">텍스트 입력</string>
+    <string name="error_general">오류: %s</string>
+
+    <!-- Add to Collections Bottom Sheet -->
+    <string name="add_to_collections_title">컬렉션에 추가</string>
+    <string name="add_new_collection_content_description">새 컬렉션 추가</string>
+    <string name="add_to_collection_button">컬렉션에 추가</string>
+    <string name="close_button">닫기</string>
+
+    <!-- Translation ViewModel Toasts -->
+    <string name="word_removed_from_dictionary">단어가 사전에서 삭제되었습니다</string>
+    <string name="word_added_to_dictionary">단어가 사전에 추가되었습니다</string>
+    <string name="operation_in_progress">잠시만 기다려주세요, 처리 중입니다</string>
+    <string name="empty_text_error">오류: 텍스트 또는 번역이 비어 있습니다</string>
+    <string name="error_message">오류: %s</string>
+
+    <!-- HelloScreen -->
+    <string name="welcome_title">앱에 오신 것을 환영합니다</string>
+    <string name="welcome_subtitle">서비스 예약과 관리를 쉽게 도와드리겠습니다.</string>
+    <string name="features_title">기능 알아보기</string>
+    <string name="features_subtitle">예약 도구와 더 많은 기능을 탐색하세요.</string>
+    <string name="get_started_title">쉽게 시작하기</string>
+    <string name="get_started_subtitle">지금 가입하고 원활한 경험을 시작하세요.</string>
+    <string name="login_button">로그인</string>
+    <string name="create_account_button_hello">계정 만들기</string>
+    <string name="exit_dialog_title">앱 종료</string>
+    <string name="exit_dialog_message">앱을 종료하시겠습니까?</string>
+    <string name="exit_dialog_confirm">예</string>
+    <string name="exit_dialog_cancel">아니오</string>
+    <string name="welcome_illustration_description">환영 일러스트레이션 %d페이지</string>
+    <string name="yes">예</string>
+    <string name="no">아니오</string>
+
+    <!-- Reset Password -->
+    <string name="reset_password_title">비밀번호 재설정</string>
+    <string name="reset_password_subtitle">비밀번호 재설정 링크를 받으려면 이메일을 입력하세요</string>
+    <string name="reset_password_button">링크 보내기</string>
+    <string name="back_to_login">로그인으로 돌아가기</string>
+
+    <string name="lang_german">Deutsch</string>
+    <string name="lang_spanish">Español</string>
+    <string name="lang_french">Français</string>
+    <string name="lang_japanese">日本語</string>
+    <string name="lang_korean">한국어</string>
+    <string name="lang_russian">Русский</string>
+    <string name="lang_chinese">中文</string>
+    <string name="lang_english">English</string>
+    <string name="choose_language_title">언어 선택</string>
+</resources>

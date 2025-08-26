@@ -1,0 +1,277 @@
+<resources>
+    <string name="app_name">LinguaLink</string>
+    <string name="hello_text">Learning the language by communicating with AI</string>
+    <string name="privacy_policy">Terms &amp; Privacy Policy</string>
+    <string name="start_messaging">Start Messaging</string>
+    <string name="label">LinguaLink</string>
+    <string name="default_web_client_id">293472141545-mb25dfusrg6moebs7ltnlejlo3ijgp4a.apps.googleusercontent.com</string>
+    <string name="logo_description">Logo</string>
+    <string name="password_visibility_toggle">Toggle password visibility</string>
+    <string name="google_logo_description">Google Logo</string>
+
+
+    <!-- BooksScreen -->
+    <string name="library_title">Library</string>
+    <string name="no_books_message">No books in this category</string>
+    <string name="add_book_content_description">Add book</string>
+    <string name="menu_content_description">Menu</string>
+    <string name="delete_button">Delete</string>
+    <string name="delete_selected_content_description">Delete selected</string>
+    <string name="clear_selection_button">Clear selection</string>
+
+    <!-- BooksTopAppBar -->
+    <string name="book_count">%d</string>
+
+    <!-- BookGridItem -->
+    <string name="no_cover_content_description">No cover</string>
+    <string name="selected_content_description">Selected</string>
+    <string name="progress_percent">%d%%</string>
+
+    <!-- DeleteBooksDialog -->
+    <string name="delete_books_dialog_title">Delete books</string>
+    <string name="delete_books_dialog_message">Are you sure you want to delete the selected books? This action cannot be undone.</string>
+    <string name="delete_books_dialog_confirm">Delete</string>
+    <string name="delete_books_dialog_cancel">Cancel</string>
+
+    <!-- ChatsScreen -->
+    <string name="no_chats_message">No chats available</string>
+    <string name="error_loading_chats">Failed to load chats</string>
+    <string name="add_chat_content_description">Add new chat</string>
+
+    <!-- ChatsTopAppBar -->
+    <string name="search_chats_hint">Search chats</string>
+
+    <!-- ChatListItem -->
+    <string name="chat_icon_content_description">Chat icon</string>
+    <string name="delete_chat_content_description">Delete chat</string>
+    <string name="no_messages_yet">No messages yet</string>
+
+    <!-- CreateChatDialog -->
+    <string name="create_chat_dialog_title">Enter Chat Title</string>
+    <string name="create_chat_dialog_label">Chat Title</string>
+    <string name="create_chat_dialog_confirm">Create</string>
+    <string name="create_chat_dialog_cancel">Cancel</string>
+
+    <!-- DeleteChatDialog -->
+    <string name="delete_chat_dialog_title">Delete Chat</string>
+    <string name="delete_chat_dialog_message">Are you sure you want to delete \'%1$s\'?</string>
+    <string name="delete_chat_dialog_confirm">Yes</string>
+    <string name="delete_chat_dialog_cancel">No</string>
+
+    <!-- Dictionary -->
+    <string name="dictionary_title">Dictionary</string>
+    <string name="search_placeholder">Search</string>
+    <string name="all_words">All words</string>
+    <string name="translations_count">%d word(s)</string>
+    <string name="no_words">No words</string>
+    <string name="learn_words">Learn words</string>
+    <string name="close_selection_mode">Close selection mode</string>
+    <string name="selected_words_count">%d word(s)</string>
+    <string name="add_to_collection">Add to collection</string>
+    <string name="delete">Delete</string>
+    <string name="manage_collections">Manage collections</string>
+    <string name="word_actions">Word actions</string>
+    <string name="move_to_collection">Move to collection</string>
+    <string name="delete_from_dictionary">Delete from dictionary</string>
+    <string name="delete_words_title">Delete %d word(s)</string>
+    <string name="delete_from_collection">Delete from \"%s\"</string>
+    <string name="close">Close</string>
+    <string name="add_to_collections">Add to collections</string>
+    <string name="new_collection_placeholder">New collection</string>
+    <string name="add_collection">Add</string>
+    <string name="manage_collections_title">Manage collections</string>
+    <string name="new_collection">New collection</string>
+    <string name="selected">Selected</string>
+    <string name="show_menu">Show menu</string>
+
+    <!-- FlashcardScreen -->
+    <string name="flashcard_title">Word card</string>
+    <string name="back_content_description">Back</string>
+    <string name="detecting_language">Detecting...</string>
+    <string name="swap_languages_content_description">Switch languages</string>
+    <string name="enter_word_placeholder">Enter word</string>
+    <string name="speak_original_content_description">Speak original</string>
+    <string name="speak_translation_content_description">Speak translation</string>
+    <string name="copy_original_content_description">Copy original</string>
+    <string name="copy_translation_content_description">Copy translation</string>
+    <string name="add_to_dictionary_content_description">Add to dictionary</string>
+    <string name="remove_from_dictionary_content_description">Remove from dictionary</string>
+    <string name="error_invalid_api_key">Error: Invalid API key</string>
+    <string name="error_rate_limit_exceeded">Error: Rate limit exceeded</string>
+    <string name="error_translation_failed">Translation error: %s</string>
+    <string name="verb_forms_section_title">Verb forms</string>
+    <string name="examples_section_title">Usage examples</string>
+    <string name="synonyms_section_title">Synonyms</string>
+    <string name="phrases_section_title">Phrases</string>
+    <string name="past_tab">Past</string>
+    <string name="present_tab">Present</string>
+    <string name="future_tab">Future</string>
+    <string name="event_label">Event</string>
+    <string name="now_label">Now</string>
+
+    <!-- LearnScreen -->
+    <string name="learn_screen_title">Flashcards (%1$d/%2$d)</string>
+    <string name="no_words_to_learn">No words to learn</string>
+    <string name="input_translation_placeholder">Enter translation</string>
+    <string name="check_button">Check</string>
+    <string name="correct_answer">Correct!</string>
+    <string name="incorrect_answer">Incorrect, try again</string>
+    <string name="forgot_label">Forgot</string>
+    <string name="remember_label">Remember</string>
+    <string name="play_sound_content_description">Play sound</string>
+
+    <!-- MainScreen -->
+    <string name="menu_open_content_description">Open Menu</string>
+    <string name="search_in_chat_placeholder">Search in chat</string>
+    <string name="avatar_content_description">Avatar</string>
+    <string name="switch_to_light_theme">Switch to Light Theme</string>
+    <string name="switch_to_dark_theme">Switch to Dark Theme</string>
+    <string name="bookmark_content_description">Bookmark</string>
+    <string name="settings_content_description">Settings</string>
+    <string name="sign_out_content_description">Sign Out</string>
+
+
+    <string name="language_label">Language</string>
+    <string name="delete_account_label">Delete account</string>
+    <string name="delete_account_confirm_title">Delete account?</string>
+    <string name="delete_account_confirm_message">Are you sure you want to delete your account? This action cannot be undone.</string>
+    <string name="sign_out_label">Sign Out</string>
+    <string name="books_label">Books</string>
+    <string name="chats_label">Chats</string>
+    <string name="dictionary_label">Dictionary</string>
+
+    <!-- ReadingScreen -->
+    <string name="remaining_pages">%d pages remaining</string>
+    <string name="book_progress">%d%% of the book</string>
+    <string name="decrease_font">Decrease font size</string>
+    <string name="increase_font">Increase font size</string>
+    <string name="book_image_description">Book image</string>
+    <string name="chapter_list_title">Chapter List</string>
+    <string name="no_chapters_found">No chapters found</string>
+    <string name="text_copied">Text copied</string>
+    <string name="translate_text">Translate: %s</string>
+    <string name="default_chapter">Chapter 1</string>
+
+    <!-- Новые строки для LoginScreen -->
+    <string name="login_title">Login</string>
+    <string name="login_subtitle">Welcome back to the app</string>
+    <string name="email_tab">Email</string>
+    <string name="phone_tab">Phone Number</string>
+    <string name="email_label">Email Address</string>
+    <string name="phone_label">Phone Number</string>
+    <string name="password_label">Password</string>
+    <string name="email_placeholder">hello@example.com</string>
+    <string name="phone_placeholder">+1 | Phone number</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="sign_in_button">Login</string>
+    <string name="or_sign_in_with">or sign in with</string>
+    <string name="google_sign_in_button">Continue with Google</string>
+    <string name="create_account_button">Create an account</string>
+    <string name="invalid_email_error">Invalid email address</string>
+    <string name="invalid_password_error">Password must be at least 6 characters</string>
+    <string name="invalid_phone_error">Invalid phone number</string>
+
+    <!-- Новые строки для SignUpScreen -->
+    <string name="sign_up_title">Create an account</string>
+    <string name="name_label">Name</string>
+    <string name="name_placeholder">John Doe</string>
+    <string name="password_requirements">Password must be at least 6 characters long, contain letters and numbers</string>
+    <string name="terms_agreement">By continuing, you agree to our</string>
+    <string name="terms_of_service">terms of service.</string>
+    <string name="sign_up_button">Sign up</string>
+    <string name="or_separator">or</string>
+    <string name="google_sign_up_button">Continue with Google</string>
+    <string name="login_prompt">Already have an account? Sign in here</string>
+    <string name="invalid_name_error">Name must be at least 2 characters</string>
+
+    <!-- Consent Dialog -->
+    <string name="consent_title">Consent to Data Processing</string>
+    <string name="consent_message">To continue using LinguaLink, please confirm that you have read and agree to our   </string>
+    <string name="consent_agree">Agree</string>
+    <string name="consent_decline">Decline</string>
+    <string name="phone_sign_in_not_supported">Phone sign-in is not supported yet</string>
+
+    <!-- Chat Screen -->
+    <string name="no_internet_connection">No internet connection</string>
+    <string name="request_limit_reached">Request limit reached</string>
+    <string name="request_limit_message">You have used up your daily limit of 20 requests. Watch an ad to unlock 20 more requests.</string>
+    <string name="watch_ad">Watch Ad</string>
+    <string name="cancel">Cancel</string>
+    <string name="message_hint">Message</string>
+    <string name="info_image">Info</string>
+    <string name="stop_typing">Stop typing</string>
+    <string name="send_message">Send message</string>
+    <string name="retry">Retry</string>
+    <string name="copied">Copied</string>
+    <string name="back">Back</string>
+    <string name="and">and</string>
+
+    <!-- Context Menu -->
+    <string name="copy_action">Copy</string>
+    <string name="translate_action">Translate</string>
+
+    <!-- Reset Password -->
+    <string name="reset_password_success">Password reset email sent</string>
+    <string name="reset_password_error">Error sending reset email</string>
+    <string name="select_all_action">Select all</string>
+
+    <!-- Error Messages -->
+    <string name="network_error">Network error</string>
+    <string name="server_not_responding">Server not responding</string>
+    <string name="response_failed">Failed to get response</string>
+    <string name="interrupted_message">Interrupted...</string>
+    <string name="search_hint">Search</string>
+
+    <!-- Translation Dialog -->
+    <string name="auto_language">Auto</string>
+    <string name="enter_text_placeholder">Enter text</string>
+    <string name="error_general">Error: %s</string>
+
+    <!-- Add to Collections Bottom Sheet -->
+    <string name="add_to_collections_title">Add to collections</string>
+    <string name="add_new_collection_content_description">Add new collection</string>
+    <string name="add_to_collection_button">Add to collection</string>
+    <string name="close_button">Close</string>
+
+    <!-- Translation ViewModel Toasts -->
+    <string name="word_removed_from_dictionary">Word removed from dictionary</string>
+    <string name="word_added_to_dictionary">Word added to dictionary</string>
+    <string name="operation_in_progress">Please wait, operation in progress</string>
+    <string name="empty_text_error">Error: Text or translation is empty</string>
+    <string name="error_message">Error: %s</string>
+
+    <!-- HelloScreen -->
+    <string name="welcome_title">Welcome to the app</string>
+    <string name="welcome_subtitle">We\'re excited to help you book and manage your service appointments with ease.</string>
+    <string name="features_title">Learn about our features</string>
+    <string name="features_subtitle">Explore our booking tools and more.</string>
+    <string name="get_started_title">Get started easily</string>
+    <string name="get_started_subtitle">Sign up today for a seamless experience.</string>
+    <string name="login_button">Login</string>
+    <string name="create_account_button_hello">Create an account</string>
+    <string name="exit_dialog_title">Exit App</string>
+    <string name="exit_dialog_message">Are you sure you want to exit the app?</string>
+    <string name="exit_dialog_confirm">Yes</string>
+    <string name="exit_dialog_cancel">No</string>
+    <string name="welcome_illustration_description">Welcome illustration page %d</string>
+
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+
+    <!-- Reset Password -->
+    <string name="reset_password_title">Reset Password</string>
+    <string name="reset_password_subtitle">Enter your email to receive a password reset link</string>
+    <string name="reset_password_button">Send Reset Link</string>
+    <string name="back_to_login">Back to Login</string>
+
+    <string name="lang_german">Deutsch</string>
+    <string name="lang_spanish">Español</string>
+    <string name="lang_french">Français</string>
+    <string name="lang_japanese">日本語</string>
+    <string name="lang_korean">한국어</string>
+    <string name="lang_russian">Русский</string>
+    <string name="lang_chinese">中文</string>
+    <string name="lang_english">English</string>
+    <string name="choose_language_title">Choose language</string>
+
+</resources>

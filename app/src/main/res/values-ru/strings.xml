@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LinguaLink</string>
+    <string name="hello_text">Изучайте язык, общаясь с ИИ</string>
+    <string name="privacy_policy">Условия и политика конфиденциальности</string>
+    <string name="start_messaging">Начать общение</string>
+    <string name="label">LinguaLink</string>
+    <string name="logo_description">Логотип</string>
+    <string name="password_visibility_toggle">Показать/скрыть пароль</string>
+    <string name="google_logo_description">Логотип Google</string>
+
+    <!-- BooksScreen -->
+    <string name="library_title">Библиотека</string>
+    <string name="no_books_message">Нет книг в этой категории</string>
+    <string name="add_book_content_description">Добавить книгу</string>
+    <string name="menu_content_description">Меню</string>
+    <string name="delete_button">Удалить</string>
+    <string name="delete_selected_content_description">Удалить выбранное</string>
+    <string name="clear_selection_button">Очистить выбор</string>
+
+    <!-- BookGridItem -->
+    <string name="no_cover_content_description">Нет обложки</string>
+    <string name="selected_content_description">Выбрано</string>
+    <string name="progress_percent">%d%%</string>
+
+    <!-- DeleteBooksDialog -->
+    <string name="delete_books_dialog_title">Удалить книги</string>
+    <string name="delete_books_dialog_message">Вы уверены, что хотите удалить выбранные книги? Это действие нельзя отменить.</string>
+    <string name="delete_books_dialog_confirm">Удалить</string>
+    <string name="delete_books_dialog_cancel">Отмена</string>
+
+    <!-- ChatsScreen -->
+    <string name="no_chats_message">Нет доступных чатов</string>
+    <string name="error_loading_chats">Не удалось загрузить чаты</string>
+    <string name="add_chat_content_description">Добавить новый чат</string>
+
+    <!-- ChatsTopAppBar -->
+    <string name="search_chats_hint">Поиск чатов</string>
+
+    <!-- ChatListItem -->
+    <string name="chat_icon_content_description">Иконка чата</string>
+    <string name="delete_chat_content_description">Удалить чат</string>
+    <string name="no_messages_yet">Пока нет сообщений</string>
+
+    <!-- CreateChatDialog -->
+    <string name="create_chat_dialog_title">Введите название чата</string>
+    <string name="create_chat_dialog_label">Название чата</string>
+    <string name="create_chat_dialog_confirm">Создать</string>
+    <string name="create_chat_dialog_cancel">Отмена</string>
+
+    <!-- DeleteChatDialog -->
+    <string name="delete_chat_dialog_title">Удалить чат</string>
+    <string name="delete_chat_dialog_message">Вы уверены, что хотите удалить \'%1$s\'?</string>
+    <string name="delete_chat_dialog_confirm">Да</string>
+    <string name="delete_chat_dialog_cancel">Нет</string>
+
+    <!-- Dictionary -->
+    <string name="dictionary_title">Словарь</string>
+    <string name="search_placeholder">Поиск</string>
+    <string name="all_words">Все слова</string>
+    <string name="translations_count">%d слово(а)</string>
+    <string name="no_words">Нет слов</string>
+    <string name="learn_words">Учить слова</string>
+    <string name="close_selection_mode">Закрыть режим выбора</string>
+    <string name="selected_words_count">%d слово(а)</string>
+    <string name="add_to_collection">Добавить в коллекцию</string>
+    <string name="delete">Удалить</string>
+    <string name="manage_collections">Управление коллекциями</string>
+    <string name="word_actions">Действия со словом</string>
+    <string name="move_to_collection">Переместить в коллекцию</string>
+    <string name="delete_from_dictionary">Удалить из словаря</string>
+    <string name="delete_words_title">Удалить %d слово(а)</string>
+    <string name="delete_from_collection">Удалить из \"%s\"</string>
+    <string name="close">Закрыть</string>
+    <string name="add_to_collections">Добавить в коллекции</string>
+    <string name="new_collection_placeholder">Новая коллекция</string>
+    <string name="add_collection">Добавить</string>
+    <string name="manage_collections_title">Управление коллекциями</string>
+    <string name="new_collection">Новая коллекция</string>
+    <string name="selected">Выбрано</string>
+    <string name="show_menu">Показать меню</string>
+
+    <!-- FlashcardScreen -->
+    <string name="flashcard_title">Карточка слова</string>
+    <string name="back_content_description">Назад</string>
+    <string name="detecting_language">Определение...</string>
+    <string name="swap_languages_content_description">Поменять языки</string>
+    <string name="enter_word_placeholder">Введите слово</string>
+    <string name="speak_original_content_description">Произнести оригинал</string>
+    <string name="speak_translation_content_description">Произнести перевод</string>
+    <string name="copy_original_content_description">Копировать оригинал</string>
+    <string name="copy_translation_content_description">Копировать перевод</string>
+    <string name="add_to_dictionary_content_description">Добавить в словарь</string>
+    <string name="remove_from_dictionary_content_description">Удалить из словаря</string>
+    <string name="error_invalid_api_key">Ошибка: Неверный API ключ</string>
+    <string name="error_rate_limit_exceeded">Ошибка: Превышен лимит запросов</string>
+    <string name="error_translation_failed">Ошибка перевода: %s</string>
+    <string name="verb_forms_section_title">Формы глагола</string>
+    <string name="examples_section_title">Примеры использования</string>
+    <string name="synonyms_section_title">Синонимы</string>
+    <string name="phrases_section_title">Фразы</string>
+    <string name="past_tab">Прошедшее</string>
+    <string name="present_tab">Настоящее</string>
+    <string name="future_tab">Будущее</string>
+    <string name="event_label">Событие</string>
+    <string name="now_label">Сейчас</string>
+
+    <!-- LearnScreen -->
+    <string name="learn_screen_title">Карточки (%1$d/%2$d)</string>
+    <string name="no_words_to_learn">Нет слов для изучения</string>
+    <string name="input_translation_placeholder">Введите перевод</string>
+    <string name="check_button">Проверить</string>
+    <string name="correct_answer">Правильно!</string>
+    <string name="incorrect_answer">Неверно, попробуйте еще раз</string>
+    <string name="forgot_label">Забыл</string>
+    <string name="remember_label">Помню</string>
+    <string name="play_sound_content_description">Воспроизвести звук</string>
+
+    <!-- MainScreen -->
+    <string name="menu_open_content_description">Открыть меню</string>
+    <string name="search_in_chat_placeholder">Поиск в чате</string>
+    <string name="avatar_content_description">Аватар</string>
+    <string name="switch_to_light_theme">Переключить на светлую тему</string>
+    <string name="switch_to_dark_theme">Переключить на темную тему</string>
+    <string name="bookmark_content_description">Закладка</string>
+    <string name="settings_content_description">Настройки</string>
+    <string name="sign_out_content_description">Выйти</string>
+    <string name="language_label">Язык</string>
+    <string name="delete_account_label">Удалить аккаунт</string>
+    <string name="delete_account_confirm_title">Удалить аккаунт?</string>
+    <string name="delete_account_confirm_message">Вы уверены, что хотите удалить свой аккаунт? Это действие необратимо.</string>
+    <string name="sign_out_label">Выйти</string>
+    <string name="books_label">Книги</string>
+    <string name="chats_label">Чаты</string>
+    <string name="dictionary_label">Словарь</string>
+
+    <!-- ReadingScreen -->
+    <string name="remaining_pages">Осталось %d страниц</string>
+    <string name="book_progress">%d%% книги</string>
+    <string name="decrease_font">Уменьшить размер шрифта</string>
+    <string name="increase_font">Увеличить размер шрифта</string>
+    <string name="book_image_description">Изображение книги</string>
+    <string name="chapter_list_title">Список глав</string>
+    <string name="no_chapters_found">Главы не найдены</string>
+    <string name="text_copied">Текст скопирован</string>
+    <string name="translate_text">Перевести: %s</string>
+    <string name="default_chapter">Глава 1</string>
+
+    <!-- LoginScreen -->
+    <string name="login_title">Вход</string>
+    <string name="login_subtitle">Добро пожаловать обратно</string>
+    <string name="email_tab">Email</string>
+    <string name="phone_tab">Номер телефона</string>
+    <string name="email_label">Email адрес</string>
+    <string name="phone_label">Номер телефона</string>
+    <string name="password_label">Пароль</string>
+    <string name="email_placeholder">hello@example.com</string>
+    <string name="phone_placeholder">+7 | Номер телефона</string>
+    <string name="forgot_password">Забыли пароль?</string>
+    <string name="sign_in_button">Войти</string>
+
+
+    <string name="book_count">%d</string>
+
+    <!-- Chat Screen -->
+    <string name="no_internet_connection">Нет подключения к интернету</string>
+    <string name="request_limit_reached">Достигнут лимит запросов</string>
+    <string name="request_limit_message">Вы исчерпали 20 запросов за день. Посмотрите рекламу, чтобы разблокировать дополнительные 20 запросов.</string>
+    <string name="watch_ad">Посмотреть рекламу</string>
+    <string name="cancel">Отмена</string>
+    <string name="message_hint">Сообщение</string>
+    <string name="info_image">Информация</string>
+    <string name="stop_typing">Остановить набор текста</string>
+    <string name="send_message">Отправить сообщение</string>
+    <string name="retry">Повторить</string>
+    <string name="copied">Скопировано</string>
+    <string name="back">Назад</string>
+    <string name="and">и</string>
+
+    <!-- Context Menu -->
+    <string name="copy_action">Копировать</string>
+    <string name="translate_action">Перевести</string>
+    <string name="select_all_action">Выделить всё</string>
+
+    <!-- Reset Password -->
+    <string name="reset_password_success">Письмо для сброса пароля отправлено</string>
+    <string name="reset_password_error">Ошибка при отправке письма для сброса пароля</string>
+
+    <!-- Error Messages -->
+    <string name="network_error">Проблемы с сетью</string>
+    <string name="server_not_responding">Сервер не отвечает</string>
+    <string name="response_failed">Не удалось отправить сообщение</string>
+    <string name="interrupted_message">Прервано...</string>
+    <string name="search_hint">Поиск</string>
+    <string name="or_sign_in_with">или войти через</string>
+    <string name="google_sign_in_button">Продолжить с Google</string>
+    <string name="create_account_button">Создать аккаунт</string>
+    <string name="invalid_email_error">Неверный email адрес</string>
+    <string name="invalid_password_error">Пароль должен содержать минимум 6 символов</string>
+    <string name="invalid_phone_error">Неверный номер телефона</string>
+
+    <!-- SignUpScreen -->
+    <string name="sign_up_title">Создать аккаунт</string>
+    <string name="name_label">Имя</string>
+    <string name="name_placeholder">Иван Иванов</string>
+    <string name="password_requirements">Пароль должен содержать минимум 6 символов, буквы и цифры</string>
+    <string name="terms_agreement">Продолжая, вы соглашаетесь с нашими</string>
+    <string name="terms_of_service">условиями использования.</string>
+    <string name="sign_up_button">Зарегистрироваться</string>
+    <string name="or_separator">или</string>
+    <string name="google_sign_up_button">Продолжить с Google</string>
+    <string name="login_prompt">Уже есть аккаунт? Войдите здесь</string>
+    <string name="invalid_name_error">Имя должно содержать не менее 2 символов</string>
+
+    <!-- Consent Dialog -->
+    <string name="consent_title">Согласие на обработку данных</string>
+    <string name="consent_message">Чтобы продолжить использовать LinguaLink, подтвердите, что вы прочитали и согласны с нашими условиями </string>
+    <string name="consent_agree">Принять</string>
+    <string name="consent_decline">Отклонить</string>
+    <string name="phone_sign_in_not_supported">Вход по номеру телефона пока недоступен</string>
+
+    <!-- Translation Dialog -->
+    <string name="auto_language">Авто</string>
+    <string name="enter_text_placeholder">Введите текст</string>
+    <string name="error_general">Ошибка: %s</string>
+
+    <!-- Add to Collections Bottom Sheet -->
+    <string name="add_to_collections_title">Добавить в коллекции</string>
+    <string name="add_new_collection_content_description">Добавить новую коллекцию</string>
+    <string name="add_to_collection_button">Добавить в коллекцию</string>
+    <string name="close_button">Закрыть</string>
+
+    <!-- Translation ViewModel Toasts -->
+    <string name="word_removed_from_dictionary">Слово удалено из словаря</string>
+    <string name="word_added_to_dictionary">Слово добавлено в словарь</string>
+    <string name="operation_in_progress">Пожалуйста, подождите, операция выполняется</string>
+    <string name="empty_text_error">Ошибка: Текст или перевод пуст</string>
+    <string name="error_message">Ошибка: %s</string>
+
+    <!-- HelloScreen -->
+    <string name="welcome_title">Добро пожаловать в приложение</string>
+    <string name="welcome_subtitle">Мы рады помочь вам легко бронировать и управлять вашими сервисными встречами.</string>
+    <string name="features_title">Узнайте о наших возможностях</string>
+    <string name="features_subtitle">Исследуйте наши инструменты бронирования и многое другое.</string>
+    <string name="get_started_title">Начните легко</string>
+    <string name="get_started_subtitle">Зарегистрируйтесь сегодня для бесперебойной работы.</string>
+    <string name="login_button">Войти</string>
+    <string name="create_account_button_hello">Создать аккаунт</string>
+    <string name="exit_dialog_title">Выход из приложения</string>
+    <string name="exit_dialog_message">Вы уверены, что хотите выйти из приложения?</string>
+    <string name="exit_dialog_confirm">Да</string>
+    <string name="exit_dialog_cancel">Нет</string>
+    <string name="welcome_illustration_description">Иллюстрация приветствия страница %d</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+
+    <!-- Reset Password -->
+    <string name="reset_password_title">Сброс пароля</string>
+    <string name="reset_password_subtitle">Введите ваш email, чтобы получить письмо для сброса пароля</string>
+    <string name="reset_password_button">Отправить письмо</string>
+    <string name="back_to_login">Вернуться к входу</string>
+
+    <string name="lang_german">Deutsch</string>
+    <string name="lang_spanish">Español</string>
+    <string name="lang_french">Français</string>
+    <string name="lang_japanese">日本語</string>
+    <string name="lang_korean">한국어</string>
+    <string name="lang_russian">Русский</string>
+    <string name="lang_chinese">中文</string>
+    <string name="lang_english">English</string>
+    <string name="choose_language_title">Выберите язык</string>
+</resources>

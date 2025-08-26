@@ -1,0 +1,36 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.idea
+
+# Security - API Keys and Credentials
+gradle.properties
+app/google-services.json
+
+# Keystore files
+*.jks
+*.keystore
+
+# Generated files
+app/build/
+build/
+
+# Firebase config
+app/src/main/res/values/google-services.xml
+app/src/generated/
+
+# Sensitive build outputs
+app/build/generated/source/buildConfig/
+app/build/generated/res/

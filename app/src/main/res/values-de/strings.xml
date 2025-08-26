@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LinguaLink</string>
+    <string name="hello_text">Sprache lernen durch Kommunikation mit KI</string>
+    <string name="privacy_policy">Nutzungsbedingungen &amp; Datenschutz</string>
+    <string name="start_messaging">Chat starten</string>
+    <string name="label">LinguaLink</string>
+    <string name="logo_description">Logo</string>
+    <string name="password_visibility_toggle">Passwort anzeigen/ausblenden</string>
+    <string name="google_logo_description">Google-Logo</string>
+
+    <string name="book_count">%d</string>
+
+    <!-- BooksScreen -->
+    <string name="library_title">Bibliothek</string>
+    <string name="no_books_message">Keine Bücher in dieser Kategorie</string>
+    <string name="add_book_content_description">Buch hinzufügen</string>
+    <string name="menu_content_description">Menü</string>
+    <string name="delete_button">Löschen</string>
+    <string name="delete_selected_content_description">Ausgewählte löschen</string>
+    <string name="clear_selection_button">Auswahl aufheben</string>
+
+    <!-- BookGridItem -->
+    <string name="no_cover_content_description">Kein Cover</string>
+    <string name="selected_content_description">Ausgewählt</string>
+    <string name="progress_percent">%d%%</string>
+
+    <!-- DeleteBooksDialog -->
+    <string name="delete_books_dialog_title">Bücher löschen</string>
+    <string name="delete_books_dialog_message">Sind Sie sicher, dass Sie die ausgewählten Bücher löschen möchten? Diese Aktion kann nicht rückgängig gemacht werden.</string>
+    <string name="delete_books_dialog_confirm">Löschen</string>
+    <string name="delete_books_dialog_cancel">Abbrechen</string>
+
+    <!-- ChatsScreen -->
+    <string name="no_chats_message">Keine Chats verfügbar</string>
+    <string name="error_loading_chats">Fehler beim Laden der Chats</string>
+    <string name="add_chat_content_description">Neuen Chat hinzufügen</string>
+
+    <!-- ChatsTopAppBar -->
+    <string name="search_chats_hint">Chats durchsuchen</string>
+
+    <!-- ChatListItem -->
+    <string name="chat_icon_content_description">Chat-Symbol</string>
+    <string name="delete_chat_content_description">Chat löschen</string>
+    <string name="no_messages_yet">Noch keine Nachrichten</string>
+
+    <!-- CreateChatDialog -->
+    <string name="create_chat_dialog_title">Chat-Titel eingeben</string>
+    <string name="create_chat_dialog_label">Chat-Titel</string>
+    <string name="create_chat_dialog_confirm">Erstellen</string>
+    <string name="create_chat_dialog_cancel">Abbrechen</string>
+
+    <!-- DeleteChatDialog -->
+    <string name="delete_chat_dialog_title">Chat löschen</string>
+    <string name="delete_chat_dialog_message">Sind Sie sicher, dass Sie \'%1$s\' löschen möchten?</string>
+    <string name="delete_chat_dialog_confirm">Ja</string>
+    <string name="delete_chat_dialog_cancel">Nein</string>
+
+    <!-- Dictionary -->
+    <string name="dictionary_title">Wörterbuch</string>
+    <string name="search_placeholder">Suchen</string>
+    <string name="all_words">Alle Wörter</string>
+    <string name="translations_count">%d Wort(er)</string>
+    <string name="no_words">Keine Wörter</string>
+    <string name="learn_words">Wörter lernen</string>
+    <string name="close_selection_mode">Auswahlmodus beenden</string>
+    <string name="selected_words_count">%d Wort(er)</string>
+    <string name="add_to_collection">Zur Sammlung hinzufügen</string>
+    <string name="delete">Löschen</string>
+    <string name="manage_collections">Sammlungen verwalten</string>
+    <string name="word_actions">Wort-Aktionen</string>
+    <string name="move_to_collection">In Sammlung verschieben</string>
+    <string name="delete_from_dictionary">Aus Wörterbuch löschen</string>
+    <string name="delete_words_title">%d Wort(er) löschen</string>
+    <string name="delete_from_collection">Aus \"%s\" löschen</string>
+    <string name="close">Schließen</string>
+    <string name="add_to_collections">Zu Sammlungen hinzufügen</string>
+    <string name="new_collection_placeholder">Neue Sammlung</string>
+    <string name="add_collection">Hinzufügen</string>
+    <string name="manage_collections_title">Sammlungen verwalten</string>
+    <string name="new_collection">Neue Sammlung</string>
+    <string name="selected">Ausgewählt</string>
+    <string name="show_menu">Menü anzeigen</string>
+
+    <!-- FlashcardScreen -->
+    <string name="flashcard_title">Wortkarte</string>
+    <string name="back_content_description">Zurück</string>
+    <string name="detecting_language">Erkennung...</string>
+    <string name="swap_languages_content_description">Sprachen wechseln</string>
+    <string name="enter_word_placeholder">Wort eingeben</string>
+    <string name="speak_original_content_description">Original aussprechen</string>
+    <string name="speak_translation_content_description">Übersetzung aussprechen</string>
+    <string name="copy_original_content_description">Original kopieren</string>
+    <string name="copy_translation_content_description">Übersetzung kopieren</string>
+    <string name="add_to_dictionary_content_description">Zum Wörterbuch hinzufügen</string>
+    <string name="remove_from_dictionary_content_description">Aus Wörterbuch entfernen</string>
+    <string name="error_invalid_api_key">Fehler: Ungültiger API-Schlüssel</string>
+    <string name="error_rate_limit_exceeded">Fehler: Rate-Limit überschritten</string>
+    <string name="error_translation_failed">Übersetzungsfehler: %s</string>
+    <string name="verb_forms_section_title">Verbformen</string>
+    <string name="examples_section_title">Verwendungsbeispiele</string>
+    <string name="synonyms_section_title">Synonyme</string>
+    <string name="phrases_section_title">Phrasen</string>
+    <string name="past_tab">Vergangenheit</string>
+    <string name="present_tab">Gegenwart</string>
+    <string name="future_tab">Zukunft</string>
+    <string name="event_label">Ereignis</string>
+    <string name="now_label">Jetzt</string>
+
+    <!-- LearnScreen -->
+    <string name="learn_screen_title">Karteikarten (%1$d/%2$d)</string>
+    <string name="no_words_to_learn">Keine Wörter zum Lernen</string>
+    <string name="input_translation_placeholder">Übersetzung eingeben</string>
+    <string name="check_button">Prüfen</string>
+    <string name="correct_answer">Richtig!</string>
+    <string name="incorrect_answer">Falsch, versuchen Sie es erneut</string>
+    <string name="forgot_label">Vergessen</string>
+    <string name="remember_label">Behalten</string>
+    <string name="play_sound_content_description">Ton abspielen</string>
+
+    <!-- MainScreen -->
+    <string name="menu_open_content_description">Menü öffnen</string>
+    <string name="search_in_chat_placeholder">Im Chat suchen</string>
+    <string name="avatar_content_description">Avatar</string>
+    <string name="switch_to_light_theme">Zu hellem Design wechseln</string>
+    <string name="switch_to_dark_theme">Zu dunklem Design wechseln</string>
+    <string name="bookmark_content_description">Lesezeichen</string>
+    <string name="settings_content_description">Einstellungen</string>
+    <string name="sign_out_content_description">Abmelden</string>
+    <string name="language_label">Sprache</string>
+    <string name="delete_account_label">Konto löschen</string>
+    <string name="delete_account_confirm_title">Konto löschen?</string>
+    <string name="delete_account_confirm_message">Sind Sie sicher, dass Sie Ihr Konto löschen möchten? Diese Aktion ist unwiderruflich.</string>
+    <string name="sign_out_label">Abmelden</string>
+    <string name="books_label">Bücher</string>
+    <string name="chats_label">Chats</string>
+    <string name="dictionary_label">Wörterbuch</string>
+
+    <!-- ReadingScreen -->
+    <string name="remaining_pages">%d Seiten übrig</string>
+    <string name="book_progress">%d%% des Buches</string>
+    <string name="decrease_font">Schriftgröße verkleinern</string>
+    <string name="increase_font">Schriftgröße vergrößern</string>
+    <string name="book_image_description">Buchbild</string>
+    <string name="chapter_list_title">Kapitelliste</string>
+    <string name="no_chapters_found">Keine Kapitel gefunden</string>
+    <string name="text_copied">Text kopiert</string>
+    <string name="translate_text">Übersetzen: %s</string>
+    <string name="default_chapter">Kapitel 1</string>
+
+    <!-- LoginScreen -->
+    <string name="login_title">Anmelden</string>
+    <string name="login_subtitle">Willkommen zurück</string>
+    <string name="email_tab">E-Mail</string>
+    <string name="phone_tab">Telefonnummer</string>
+    <string name="email_label">E-Mail-Adresse</string>
+    <string name="phone_label">Telefonnummer</string>
+    <string name="password_label">Passwort</string>
+    <string name="email_placeholder">hallo@beispiel.com</string>
+    <string name="phone_placeholder">+49 | Telefonnummer</string>
+    <string name="forgot_password">Passwort vergessen?</string>
+    <string name="sign_in_button">Anmelden</string>
+    <string name="or_sign_in_with">oder anmelden mit</string>
+    <string name="google_sign_in_button">Mit Google fortfahren</string>
+    <string name="create_account_button">Konto erstellen</string>
+    <string name="invalid_email_error">Ungültige E-Mail-Adresse</string>
+    <string name="invalid_password_error">Passwort muss mindestens 6 Zeichen lang sein</string>
+    <string name="invalid_phone_error">Ungültige Telefonnummer</string>
+
+    <!-- SignUpScreen -->
+    <string name="sign_up_title">Konto erstellen</string>
+    <string name="name_label">Name</string>
+    <string name="name_placeholder">Max Mustermann</string>
+    <string name="password_requirements">Passwort muss mindestens 6 Zeichen lang sein und Buchstaben und Zahlen enthalten</string>
+    <string name="terms_agreement">Durch Fortfahren stimmen Sie unseren</string>
+    <string name="terms_of_service">Nutzungsbedingungen zu.</string>
+    <string name="sign_up_button">Registrieren</string>
+    <string name="or_separator">oder</string>
+    <string name="google_sign_up_button">Mit Google fortfahren</string>
+    <string name="login_prompt">Bereits ein Konto? Hier anmelden</string>
+    <string name="invalid_name_error">Name muss mindestens 2 Zeichen lang sein</string>
+
+    <!-- Consent Dialog -->
+    <string name="consent_title">Zustimmung zur Datenverarbeitung</string>
+    <string name="consent_message">Um LinguaLink weiterhin zu nutzen, bestätigen Sie bitte, dass Sie unsere Bedingungen gelesen haben und ihnen zustimmen  </string>
+    <string name="consent_agree">Zustimmen</string>
+    <string name="consent_decline">Ablehnen</string>
+    <string name="phone_sign_in_not_supported">Die Anmeldung per Telefon ist noch nicht verfügbar</string>
+
+    <!-- Chat Screen -->
+    <string name="no_internet_connection">Keine Internetverbindung</string>
+    <string name="request_limit_reached">Anfragelimit erreicht</string>
+    <string name="request_limit_message">Sie haben das Tageslimit von 20 Anfragen erreicht. Schauen Sie eine Anzeige, um 20 weitere Anfragen freizuschalten.</string>
+    <string name="watch_ad">Anzeige ansehen</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="message_hint">Nachricht</string>
+    <string name="info_image">Information</string>
+    <string name="stop_typing">Eingabe beenden</string>
+    <string name="send_message">Nachricht senden</string>
+    <string name="retry">Wiederholen</string>
+    <string name="copied">Kopiert</string>
+    <string name="back">Zurück</string>
+    <string name="and">und</string>
+
+    <!-- Context Menu -->
+    <string name="copy_action">Kopieren</string>
+    <string name="translate_action">Übersetzen</string>
+    <string name="select_all_action">Alles auswählen</string>
+
+    <!-- Reset Password -->
+    <string name="reset_password_success">E-Mail zum Zurücksetzen des Passworts gesendet</string>
+    <string name="reset_password_error">Fehler beim Senden der E-Mail zum Zurücksetzen des Passworts</string>
+
+    <!-- Error Messages -->
+    <string name="network_error">Netzwerkfehler</string>
+    <string name="server_not_responding">Server antwortet nicht</string>
+    <string name="response_failed">Antwort fehlgeschlagen</string>
+    <string name="interrupted_message">Unterbrochen...</string>
+    <string name="search_hint">Suchen</string>
+
+    <!-- Translation Dialog -->
+    <string name="auto_language">Auto</string>
+    <string name="enter_text_placeholder">Text eingeben</string>
+    <string name="error_general">Fehler: %s</string>
+
+    <!-- Add to Collections Bottom Sheet -->
+    <string name="add_to_collections_title">Zu Sammlungen hinzufügen</string>
+    <string name="add_new_collection_content_description">Neue Sammlung hinzufügen</string>
+    <string name="add_to_collection_button">Zur Sammlung hinzufügen</string>
+    <string name="close_button">Schließen</string>
+
+    <!-- Translation ViewModel Toasts -->
+    <string name="word_removed_from_dictionary">Wort aus Wörterbuch entfernt</string>
+    <string name="word_added_to_dictionary">Wort zum Wörterbuch hinzugefügt</string>
+    <string name="operation_in_progress">Bitte warten, Vorgang läuft</string>
+    <string name="empty_text_error">Fehler: Text oder Übersetzung ist leer</string>
+    <string name="error_message">Fehler: %s</string>
+
+    <!-- HelloScreen -->
+    <string name="welcome_title">Willkommen in der App</string>
+    <string name="welcome_subtitle">Wir freuen uns, Ihnen bei der einfachen Buchung und Verwaltung Ihrer Service-Termine zu helfen.</string>
+    <string name="features_title">Lernen Sie unsere Funktionen kennen</string>
+    <string name="features_subtitle">Entdecken Sie unsere Buchungstools und mehr.</string>
+    <string name="get_started_title">Einfach loslegen</string>
+    <string name="get_started_subtitle">Registrieren Sie sich heute für ein nahtloses Erlebnis.</string>
+    <string name="login_button">Anmelden</string>
+    <string name="create_account_button_hello">Konto erstellen</string>
+    <string name="exit_dialog_title">App beenden</string>
+    <string name="exit_dialog_message">Sind Sie sicher, dass Sie die App beenden möchten?</string>
+    <string name="exit_dialog_confirm">Ja</string>
+    <string name="exit_dialog_cancel">Nein</string>
+    <string name="welcome_illustration_description">Willkommensillustration Seite %d</string>
+    <string name="yes">Ja</string>
+    <string name="no">Nein</string>
+
+    <!-- Reset Password -->
+    <string name="reset_password_title">Passwort zurücksetzen</string>
+    <string name="reset_password_subtitle">Geben Sie Ihre E-Mail-Adresse ein, um einen Link zum Zurücksetzen des Passworts zu erhalten</string>
+    <string name="reset_password_button">Link senden</string>
+    <string name="back_to_login">Zurück zur Anmeldung</string>
+
+    <string name="lang_german">Deutsch</string>
+    <string name="lang_spanish">Español</string>
+    <string name="lang_french">Français</string>
+    <string name="lang_japanese">日本語</string>
+    <string name="lang_korean">한국어</string>
+    <string name="lang_russian">Русский</string>
+    <string name="lang_chinese">中文</string>
+    <string name="lang_english">English</string>
+    <string name="choose_language_title">Sprache auswählen</string>
+</resources>

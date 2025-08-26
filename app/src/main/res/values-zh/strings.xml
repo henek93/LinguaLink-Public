@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LinguaLink</string>
+    <string name="hello_text">通过AI交流学习语言</string>
+    <string name="privacy_policy">条款和隐私政策</string>
+    <string name="start_messaging">开始聊天</string>
+    <string name="label">LinguaLink</string>
+    <string name="logo_description">标志</string>
+    <string name="password_visibility_toggle">显示/隐藏密码</string>
+    <string name="google_logo_description">Google标志</string>
+
+    <!-- BooksScreen -->
+    <string name="library_title">图书馆</string>
+    <string name="no_books_message">此类别中没有书籍</string>
+    <string name="add_book_content_description">添加书籍</string>
+    <string name="menu_content_description">菜单</string>
+    <string name="delete_button">删除</string>
+    <string name="delete_selected_content_description">删除所选</string>
+    <string name="clear_selection_button">清除选择</string>
+
+    <!-- BookGridItem -->
+    <string name="no_cover_content_description">无封面</string>
+    <string name="selected_content_description">已选择</string>
+    <string name="progress_percent">%d%%</string>
+
+    <!-- DeleteBooksDialog -->
+    <string name="delete_books_dialog_title">删除书籍</string>
+    <string name="delete_books_dialog_message">确定要删除选中的书籍吗？此操作无法撤销。</string>
+    <string name="delete_books_dialog_confirm">删除</string>
+    <string name="delete_books_dialog_cancel">取消</string>
+
+    <!-- ChatsScreen -->
+    <string name="no_chats_message">没有可用的聊天</string>
+    <string name="error_loading_chats">加载聊天失败</string>
+    <string name="add_chat_content_description">添加新聊天</string>
+
+    <!-- ChatsTopAppBar -->
+    <string name="search_chats_hint">搜索聊天</string>
+
+    <!-- ChatListItem -->
+    <string name="chat_icon_content_description">聊天图标</string>
+    <string name="delete_chat_content_description">删除聊天</string>
+    <string name="no_messages_yet">暂无消息</string>
+
+    <!-- CreateChatDialog -->
+    <string name="create_chat_dialog_title">输入聊天标题</string>
+    <string name="create_chat_dialog_label">聊天标题</string>
+    <string name="create_chat_dialog_confirm">创建</string>
+    <string name="create_chat_dialog_cancel">取消</string>
+
+    <!-- DeleteChatDialog -->
+    <string name="delete_chat_dialog_title">删除聊天</string>
+    <string name="delete_chat_dialog_message">确定要删除\'%1$s\'吗？</string>
+    <string name="delete_chat_dialog_confirm">是</string>
+    <string name="delete_chat_dialog_cancel">否</string>
+
+    <!-- Dictionary -->
+    <string name="dictionary_title">词典</string>
+    <string name="search_placeholder">搜索</string>
+    <string name="all_words">所有单词</string>
+    <string name="translations_count">%d个单词</string>
+    <string name="no_words">没有单词</string>
+    <string name="learn_words">学习单词</string>
+    <string name="close_selection_mode">关闭选择模式</string>
+    <string name="selected_words_count">%d个单词</string>
+    <string name="add_to_collection">添加到收藏</string>
+    <string name="delete">删除</string>
+    <string name="manage_collections">管理收藏</string>
+    <string name="word_actions">单词操作</string>
+    <string name="move_to_collection">移动到收藏</string>
+    <string name="delete_from_dictionary">从词典中删除</string>
+    <string name="delete_words_title">删除%d个单词</string>
+    <string name="delete_from_collection">从\"%s\"中删除</string>
+    <string name="close">关闭</string>
+    <string name="add_to_collections">添加到收藏</string>
+    <string name="new_collection_placeholder">新收藏</string>
+    <string name="add_collection">添加</string>
+    <string name="manage_collections_title">管理收藏</string>
+    <string name="new_collection">新收藏</string>
+    <string name="selected">已选择</string>
+    <string name="show_menu">显示菜单</string>
+
+    <!-- FlashcardScreen -->
+    <string name="flashcard_title">单词卡片</string>
+    <string name="back_content_description">返回</string>
+    <string name="detecting_language">检测中...</string>
+    <string name="swap_languages_content_description">切换语言</string>
+    <string name="enter_word_placeholder">输入单词</string>
+    <string name="speak_original_content_description">朗读原文</string>
+    <string name="speak_translation_content_description">朗读翻译</string>
+    <string name="copy_original_content_description">复制原文</string>
+    <string name="copy_translation_content_description">复制翻译</string>
+    <string name="add_to_dictionary_content_description">添加到词典</string>
+    <string name="remove_from_dictionary_content_description">从词典中移除</string>
+    <string name="error_invalid_api_key">错误：无效的API密钥</string>
+    <string name="error_rate_limit_exceeded">错误：超出速率限制</string>
+    <string name="error_translation_failed">翻译错误：%s</string>
+    <string name="verb_forms_section_title">动词形式</string>
+    <string name="examples_section_title">使用示例</string>
+    <string name="synonyms_section_title">同义词</string>
+    <string name="phrases_section_title">短语</string>
+    <string name="past_tab">过去</string>
+    <string name="present_tab">现在</string>
+    <string name="future_tab">将来</string>
+    <string name="event_label">事件</string>
+    <string name="now_label">现在</string>
+
+    <!-- LearnScreen -->
+    <string name="learn_screen_title">卡片（%1$d/%2$d）</string>
+    <string name="no_words_to_learn">没有要学习的单词</string>
+    <string name="input_translation_placeholder">输入翻译</string>
+    <string name="check_button">检查</string>
+    <string name="correct_answer">正确！</string>
+    <string name="incorrect_answer">错误，请重试</string>
+    <string name="forgot_label">忘记</string>
+    <string name="remember_label">记住</string>
+    <string name="play_sound_content_description">播放声音</string>
+
+    <!-- MainScreen -->
+    <string name="menu_open_content_description">打开菜单</string>
+    <string name="search_in_chat_placeholder">在聊天中搜索</string>
+    <string name="avatar_content_description">头像</string>
+    <string name="switch_to_light_theme">切换到浅色主题</string>
+    <string name="switch_to_dark_theme">切换到深色主题</string>
+    <string name="bookmark_content_description">书签</string>
+    <string name="settings_content_description">设置</string>
+    <string name="sign_out_content_description">退出</string>
+    <string name="language_label">语言</string>
+    <string name="delete_account_label">删除账户</string>
+    <string name="delete_account_confirm_title">删除账户？</string>
+    <string name="delete_account_confirm_message">您确定要删除您的账户吗？此操作无法撤销。</string>
+    <string name="sign_out_label">退出</string>
+    <string name="books_label">书籍</string>
+    <string name="chats_label">聊天</string>
+    <string name="dictionary_label">词典</string>
+
+    <!-- ReadingScreen -->
+    <string name="remaining_pages">剩余%d页</string>
+    <string name="book_progress">完成%d%%</string>
+    <string name="decrease_font">减小字体</string>
+    <string name="increase_font">增大字体</string>
+    <string name="book_image_description">书籍图片</string>
+    <string name="chapter_list_title">章节列表</string>
+    <string name="no_chapters_found">未找到章节</string>
+    <string name="text_copied">文本已复制</string>
+    <string name="translate_text">翻译：%s</string>
+    <string name="default_chapter">第1章</string>
+
+    <!-- LoginScreen -->
+    <string name="login_title">登录</string>
+    <string name="login_subtitle">欢迎回来</string>
+    <string name="email_tab">邮箱</string>
+    <string name="phone_tab">手机号码</string>
+    <string name="email_label">邮箱地址</string>
+    <string name="phone_label">手机号码</string>
+    <string name="password_label">密码</string>
+    <string name="email_placeholder">hello@example.com</string>
+    <string name="phone_placeholder">+86 | 手机号码</string>
+    <string name="forgot_password">忘记密码？</string>
+    <string name="sign_in_button">登录</string>
+    <string name="or_sign_in_with">或使用以下方式登录</string>
+    <string name="google_sign_in_button">使用Google继续</string>
+    <string name="create_account_button">创建账号</string>
+    <string name="invalid_email_error">无效的邮箱地址</string>
+    <string name="invalid_password_error">密码必须至少6个字符</string>
+    <string name="invalid_phone_error">无效的手机号码</string>
+
+    <!-- SignUpScreen -->
+    <string name="sign_up_title">创建账号</string>
+    <string name="name_label">姓名</string>
+    <string name="name_placeholder">张三</string>
+    <string name="password_requirements">密码必须至少6个字符，包含字母和数字</string>
+    <string name="terms_agreement">继续即表示您同意我们的</string>
+    <string name="terms_of_service">服务条款。</string>
+    <string name="sign_up_button">注册</string>
+    <string name="or_separator">或</string>
+    <string name="google_sign_up_button">使用Google继续</string>
+    <string name="login_prompt">已有账号？在此登录</string>
+    <string name="invalid_name_error">姓名必须至少2个字符</string>
+
+    <!-- Consent Dialog -->
+    <string name="consent_title">数据处理同意书</string>
+    <string name="consent_message">要继续使用LinguaLink，请确认您已阅读并同意我们的条款  </string>
+    <string name="consent_agree">同意</string>
+    <string name="consent_decline">拒绝</string>
+    <string name="phone_sign_in_not_supported">暂不支持手机号登录</string>
+
+    <!-- Translation Dialog -->
+    <string name="auto_language">自动</string>
+    <string name="enter_text_placeholder">输入文本</string>
+    <string name="error_general">错误：%s</string>
+
+    <!-- Add to Collections Bottom Sheet -->
+    <string name="add_to_collections_title">添加到收藏</string>
+    <string name="add_new_collection_content_description">添加新收藏</string>
+    <string name="add_to_collection_button">添加到收藏</string>
+    <string name="close_button">关闭</string>
+
+    <string name="book_count">%d</string>
+    <string name="and">和</string>
+
+    <!-- Reset Password -->
+    <string name="reset_password_success">密码重置邮件已发送</string>
+    <string name="reset_password_error">发送重置邮件时出错</string>
+
+    <!-- Chat Screen -->
+    <string name="no_internet_connection">无网络连接</string>
+    <string name="request_limit_reached">达到请求限制</string>
+    <string name="request_limit_message">您已达到每日20次请求限制。观看广告可解锁额外20次请求。</string>
+    <string name="watch_ad">观看广告</string>
+    <string name="cancel">取消</string>
+    <string name="message_hint">消息</string>
+    <string name="info_image">信息</string>
+    <string name="stop_typing">停止输入</string>
+    <string name="send_message">发送</string>
+    <string name="retry">重试</string>
+    <string name="copied">已复制</string>
+    <string name="back">返回</string>
+
+    <!-- Context Menu -->
+    <string name="copy_action">复制</string>
+    <string name="translate_action">翻译</string>
+    <string name="select_all_action">全选</string>
+
+    <!-- Error Messages -->
+    <string name="network_error">网络错误</string>
+    <string name="server_not_responding">服务器无响应</string>
+    <string name="response_failed">发送消息失败</string>
+    <string name="interrupted_message">已中断...</string>
+    <string name="search_hint">搜索</string>
+
+    <!-- Translation ViewModel Toasts -->
+    <string name="word_removed_from_dictionary">单词已从词典中移除</string>
+    <string name="word_added_to_dictionary">单词已添加到词典</string>
+    <string name="operation_in_progress">请稍候，操作正在进行</string>
+    <string name="empty_text_error">错误：文本或翻译为空</string>
+    <string name="error_message">错误：%s</string>
+
+    <!-- HelloScreen -->
+    <string name="welcome_title">欢迎使用应用</string>
+    <string name="welcome_subtitle">我们很高兴能帮助您轻松预约和管理服务。</string>
+    <string name="features_title">了解我们的功能</string>
+    <string name="features_subtitle">探索我们的预约工具和更多功能。</string>
+    <string name="get_started_title">轻松开始</string>
+    <string name="get_started_subtitle">立即注册，享受流畅体验。</string>
+    <string name="login_button">登录</string>
+    <string name="create_account_button_hello">创建账号</string>
+    <string name="exit_dialog_title">退出应用</string>
+    <string name="exit_dialog_message">确定要退出应用吗？</string>
+    <string name="exit_dialog_confirm">是</string>
+    <string name="exit_dialog_cancel">否</string>
+    <string name="welcome_illustration_description">欢迎插图第%d页</string>
+    <string name="yes">是</string>
+    <string name="no">否</string>
+
+    <!-- Reset Password -->
+    <string name="reset_password_title">重置密码</string>
+    <string name="reset_password_subtitle">输入您的邮箱以接收密码重置链接</string>
+    <string name="reset_password_button">发送重置链接</string>
+    <string name="back_to_login">返回登录</string>
+
+    <string name="lang_german">Deutsch</string>
+    <string name="lang_spanish">Español</string>
+    <string name="lang_french">Français</string>
+    <string name="lang_japanese">日本語</string>
+    <string name="lang_korean">한국어</string>
+    <string name="lang_russian">Русский</string>
+    <string name="lang_chinese">中文</string>
+    <string name="lang_english">English</string>
+    <string name="choose_language_title">选择语言</string>
+</resources>
